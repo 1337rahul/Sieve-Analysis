@@ -1,0 +1,6 @@
+{
+  "name": "IS Sieve Analysis",
+  "description": "Gradation test and 3D industrial sieve stack simulation matching IS 2386 Part I and IS 383:2016 standards with interactive particle streams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
